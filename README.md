@@ -8,7 +8,7 @@ Các phiên bản mới nhất được phát hành tại mục **Releases** c�
 
 ## 📥 Tải game
 
-👉 **[TẢI PHIÊN BẢN MỚI NHẤT — v1.0.6](https://github.com/thachdeptrai/NroGT-Releases/releases/tag/v1.0.6)**
+👉 **[TẢI PHIÊN BẢN MỚI NHẤT — v1.0.7](https://github.com/thachdeptrai/NroGT-Releases/releases/tag/v1.0.7)**
 
 Luôn xem bản mới nhất tại [Releases/latest](https://github.com/thachdeptrai/NroGT-Releases/releases/latest).
 
@@ -16,15 +16,15 @@ Trong phần **Assets**, hãy chọn file phù hợp với thiết bị của b�
 
 | Thiết bị | File cần tải | Ghi chú |
 |---|---|---|
-| 🖥️ Windows PC | [NroGT.zip](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.6/NroGT.zip) | Bản mới nhất v1.0.6 |
-| 🤖 Android | [NroGT.apk](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.6/NroGT.apk) | Bản mới nhất v1.0.6 |
-| 🍎 iPhone / iPad | [NroGT.ipa](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.6/NroGT.ipa) | IPA chưa ký; cần tự ký trước khi cài |
+| 🖥️ Windows PC | [NroGT.zip](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.7/NroGT.zip) | Bản mới nhất v1.0.7 |
+| 🤖 Android | [NroGT.apk](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.7/NroGT.apk) | Bản mới nhất v1.0.7 |
+| 🍎 iPhone / iPad | [NroGT.ipa](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.7/NroGT.ipa) | IPA chưa ký; cần tự ký trước khi cài |
 
 ---
 
 ## 🖥️ Windows
 
-Tải [NroGT.zip](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.6/NroGT.zip).
+Tải [NroGT.zip](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.7/NroGT.zip).
 
 ### Cách cài đặt
 
@@ -42,7 +42,7 @@ Tải [NroGT.zip](https://github.com/thachdeptrai/NroGT-Releases/releases/downlo
 
 ## 🤖 Android
 
-Tải [NroGT.apk](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.6/NroGT.apk).
+Tải [NroGT.apk](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.7/NroGT.apk).
 
 ### Cách cài đặt
 
@@ -58,7 +58,7 @@ Tải [NroGT.apk](https://github.com/thachdeptrai/NroGT-Releases/releases/downlo
 
 ## 🍎 iOS / iPadOS
 
-Tải [NroGT.ipa (v1.0.6)](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.6/NroGT.ipa).
+Tải [NroGT.ipa (v1.0.7)](https://github.com/thachdeptrai/NroGT-Releases/releases/download/v1.0.7/NroGT.ipa).
 
 File IPA không thể cài trực tiếp bằng cách nhấn vào file trên iPhone/iPad.
 
